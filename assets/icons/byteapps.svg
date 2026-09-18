@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#171e26" stroke="#c47a1a" stroke-width="3"/>
+  <text x="32" y="44" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#e09a3e" text-anchor="middle">B</text>
+  <circle cx="46" cy="20" r="5" fill="#c47a1a"/>
+</svg>

@@ -14,7 +14,8 @@ Personal professional website for Salvador Guerrero, hosted on GitHub Pages.
 ```
 ├── index.html          # Single-page site (all HTML, CSS, JS inline)
 ├── assets/
-│   └── profile.jpg     # Profile photo used in the hero section
+│   ├── profile.jpg     # Profile photo used in the hero section
+│   └── icons/          # App icons (Graffito, Prime apps, ByteApps "B" mark)
 ├── .claude/
 │   └── launch.json     # Dev server config (Python http.server on port 8080)
 ├── .gitignore
@@ -37,9 +38,15 @@ Or use the Claude Code preview with the `static-site` configuration in `.claude/
 
 - **Hero**: Profile photo, name, title, tagline, social links
 - **About**: What I Do, Interests, Education, Technologies cards
-- **Tools & Projects**: Open source project cards linking to GitHub repos
+- **ByteApps**: Teaser for [byteapps.com](https://byteapps.com) — Graffito,
+  one summary card for the six Passport Prime apps, Pi Tunnel, and a
+  "See everything" link. Deliberately not a full copy: the Prime app cards
+  live only on byteapps.com so the two sites don't drift. The nav bar,
+  hero social row, and footer also link to byteapps.com.
+- **Tools & Projects**: Personal open source project cards (Coinceal, PSBT
+  Decoder, Dustpan, ...) linking to GitHub repos or live pages
 - **Blog**: Articles from Medium (@ObjSal)
-- **Games**: Game project cards
+- **Games**: Game project cards (Impostor first)
 - **Experience**: Professional timeline from LinkedIn
 
 ## Notes
