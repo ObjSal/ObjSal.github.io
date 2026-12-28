@@ -16,8 +16,15 @@ Personal professional website for Salvador Guerrero, hosted on GitHub Pages.
 ├── assets/
 │   ├── profile.jpg     # Profile photo used in the hero section
 │   └── icons/          # App icons (Graffito, Prime apps, ByteApps "B" mark)
+├── bitcoin-gift-paper-wallet/  # Legacy GitHub Pages path redirects
+│   ├── index.html
+│   ├── sweep.html      # Forwards bill data (?wif= / #wif=) as fragment
+│   ├── recover.html
+│   ├── donate.html
+│   └── faucet.html
 ├── .claude/
 │   └── launch.json     # Dev server config (Python http.server on port 8080)
+├── .nojekyll           # Serve as pure static files (disable Jekyll)
 ├── .gitignore
 ├── LICENSE
 ├── README.md
@@ -55,3 +62,9 @@ Or use the Claude Code preview with the `static-site` configuration in `.claude/
 - Profile data was sourced from LinkedIn, GitHub, Medium, and X
 - The site is a single `index.html` file with all styles and scripts inline
 - Responsive design with a mobile hamburger menu
+- `.nojekyll` keeps GitHub Pages from running Jekyll so the
+  `bitcoin-gift-paper-wallet/` redirect folder is served as plain static HTML
+- Those redirects exist because printed gift-bill QR codes still point at
+  `objsal.github.io/bitcoin-gift-paper-wallet/…`; the live project is now at
+  [byteapps.com/bitcoin-gift-paper-wallet](https://byteapps.com/bitcoin-gift-paper-wallet/)
+  ([ByteApps/bitcoin-gift-paper-wallet](https://github.com/ByteApps/bitcoin-gift-paper-wallet))
