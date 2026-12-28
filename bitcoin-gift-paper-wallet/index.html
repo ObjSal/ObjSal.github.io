@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex, nofollow">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'">
+  <title>Moved — Bitcoin Gift Paper Wallet</title>
+  <style>
+    body {
+      margin: 2rem;
+      font-family: system-ui, sans-serif;
+      line-height: 1.5;
+      color: #111;
+      background: #fff;
+    }
+    a { color: #0b57d0; }
+  </style>
+</head>
+<body>
+  <p>This page has moved to <a id="fallback" href="https://byteapps.com/bitcoin-gift-paper-wallet/">https://byteapps.com/bitcoin-gift-paper-wallet/</a>.</p>
+  <p>If you are not redirected automatically, use the link above. Bill private keys are not included in this fallback link; open the bill QR again after the move, or enter the key on the new site.</p>
+  <script>
+(function () {
+  // Fixed destination only — never take a redirect target from the URL.
+  var DEST_BASE = 'https://byteapps.com/bitcoin-gift-paper-wallet/';
+  var DEST_PATH = '';
+
+  function mergeParams() {
+    var merged = new URLSearchParams();
+    // Older bills put data in the query string; newer bills use the fragment.
+    // Carry both into the destination fragment so the key is not sent to the
+    // next server in the request URL. Fragment values win on key conflicts
+    // (same preference as sweep.html on the destination).
+    try {
+      var query = new URLSearchParams(window.location.search || "");
+      query.forEach(function (value, key) {
+        merged.set(key, value);
+      });
+    } catch (_) { /* ignore malformed query */ }
+
+    try {
+      var rawHash = window.location.hash || "";
+      if (rawHash.charAt(0) === "#") rawHash = rawHash.slice(1);
+      var fragment = new URLSearchParams(rawHash);
+      fragment.forEach(function (value, key) {
+        merged.set(key, value);
+      });
+    } catch (_) { /* ignore malformed fragment */ }
+
+    return merged;
+  }
+
+  var params = mergeParams();
+  var dest = DEST_BASE + DEST_PATH;
+  var serialized = params.toString();
+  if (serialized) dest += "#" + serialized;
+
+  // replace() drops this redirect URL (and any ?wif=…) from history when possible.
+  window.location.replace(dest);
+})();
+  </script>
+</body>
+</html>
