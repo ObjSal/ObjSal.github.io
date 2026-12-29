@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex, nofollow">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'">
+  <title>Moved — PSBT Decoder</title>
+  <style>
+    body {
+      margin: 2rem;
+      font-family: system-ui, sans-serif;
+      line-height: 1.5;
+      color: #111;
+      background: #fff;
+    }
+    a { color: #0b57d0; }
+  </style>
+</head>
+<body>
+  <p>This page has moved to <a id="fallback" href="https://byteapps.com/psbt-decoder/">https://byteapps.com/psbt-decoder/</a>.</p>
+  <p>If you are not redirected automatically, use the link above. PSBT / transaction data from the old URL is not included in this fallback link; open the original link again after the move, or paste the data on the new site.</p>
+  <script>
+(function () {
+  // Fixed destination only — never take a redirect target from the URL.
+  var DEST_BASE = 'https://byteapps.com/';
+  var DEST_PATH = 'psbt-decoder/';
+
+  // Preserve query string and fragment as the destination reads them
+  // (?network=&embed=1#<psbt-or-tx>). Do not re-parse the fragment as
+  // key=value — the decoder treats it as opaque payload data.
+  var dest = DEST_BASE + DEST_PATH + (window.location.search || "") + (window.location.hash || "");
+
+  // replace() drops this redirect URL from history when possible.
+  window.location.replace(dest);
+})();
+  </script>
+</body>
+</html>

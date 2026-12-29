@@ -22,6 +22,13 @@ Personal professional website for Salvador Guerrero, hosted on GitHub Pages.
 │   ├── recover.html
 │   ├── donate.html
 │   └── faucet.html
+├── dustpan/            # Legacy GitHub Pages path redirects → dustpan.byteapps.com
+│   ├── index.html
+│   ├── donate.html
+│   ├── tools/qr-scanner.html
+│   └── psbt-decoder/   # Embedded decoder; preserves ?query and #fragment
+├── psbt-decoder/       # Legacy redirect → byteapps.com/psbt-decoder/
+│   └── index.html
 ├── .claude/
 │   └── launch.json     # Dev server config (Python http.server on port 8080)
 ├── .nojekyll           # Serve as pure static files (disable Jekyll)
@@ -63,8 +70,12 @@ Or use the Claude Code preview with the `static-site` configuration in `.claude/
 - The site is a single `index.html` file with all styles and scripts inline
 - Responsive design with a mobile hamburger menu
 - `.nojekyll` keeps GitHub Pages from running Jekyll so the
-  `bitcoin-gift-paper-wallet/` redirect folder is served as plain static HTML
-- Those redirects exist because printed gift-bill QR codes still point at
-  `objsal.github.io/bitcoin-gift-paper-wallet/…`; the live project is now at
-  [byteapps.com/bitcoin-gift-paper-wallet](https://byteapps.com/bitcoin-gift-paper-wallet/)
-  ([ByteApps/bitcoin-gift-paper-wallet](https://github.com/ByteApps/bitcoin-gift-paper-wallet))
+  redirect folders are served as plain static HTML
+- Those redirects exist because GitHub does not redirect Pages sites after a
+  repo transfer; old `objsal.github.io/…` paths stay alive here:
+  - `bitcoin-gift-paper-wallet/` → [byteapps.com/bitcoin-gift-paper-wallet](https://byteapps.com/bitcoin-gift-paper-wallet/)
+    ([ByteApps/bitcoin-gift-paper-wallet](https://github.com/ByteApps/bitcoin-gift-paper-wallet))
+  - `dustpan/` → [dustpan.byteapps.com](https://dustpan.byteapps.com/)
+    ([ByteApps/dustpan](https://github.com/ByteApps/dustpan))
+  - `psbt-decoder/` → [byteapps.com/psbt-decoder](https://byteapps.com/psbt-decoder/)
+    ([ByteApps/psbt-decoder](https://github.com/ByteApps/psbt-decoder))
